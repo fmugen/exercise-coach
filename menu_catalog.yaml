@@ -1,0 +1,139 @@
+# 事前承認済み運動メニューカタログ
+#
+# 各エントリの構造:
+#   name: 表示名
+#   duration_sec: 1セットの目安時間（秒）
+#   reps: 目安回数（あれば）
+#   level_min: このメニューが解禁される最低レベル
+#   note: 実施時の注意・コツ
+#   safety_tags: 安全レビュー用タグ（除外フィルタで使う）
+#
+# safety_tags の意味:
+#   seated              - 座位で実施
+#   supine              - 仰臥位（あおむけ）で実施
+#   standing_short      - 短時間立位（5分以内）
+#   standing_long       - 長時間立位
+#   no_jump             - ジャンプを含まない（このカタログの種目は全部これ）
+#   no_valsalva         - バルサルバ呼吸を要求しない
+#   no_forward_bend     - 深い前屈を含まない
+#   forward_bend_shallow - 浅い前屈を含む（角度30度まで）
+#   hip_load            - 股関節に荷重がかかる
+#   requires_post_meal_check - 食後2時間以内なら除外
+
+aerobic:
+  - name: 椅子マーチ
+    duration_sec: 60
+    level_min: 1
+    note: 椅子に座って太ももを交互に持ち上げる。腕も軽く振る。
+    safety_tags: [seated, no_valsalva]
+
+  - name: その場足踏み
+    duration_sec: 60
+    level_min: 1
+    note: 立った状態で足踏み。手は自然に振る。バランスが不安なら椅子の背に手を添える。
+    safety_tags: [standing_short, no_valsalva]
+
+  - name: 室内ウォーキング
+    duration_sec: 180
+    level_min: 2
+    note: 部屋の中を一定のペースで歩く。会話できる強度。
+    safety_tags: [standing_long, no_valsalva]
+
+  - name: 踏み台昇降(低段差)
+    duration_sec: 120
+    level_min: 3
+    note: 10cm以下の段差を使う。膝に違和感が出たら中止。
+    safety_tags: [standing_long, hip_load, no_valsalva]
+
+resistance:
+  - name: 壁プッシュアップ
+    duration_sec: 45
+    reps: 8
+    level_min: 1
+    note: 壁から腕の長さ分離れて立ち、両手を肩幅で壁につけて押す。息を止めない。
+    safety_tags: [standing_short, no_valsalva]
+
+  - name: 浅スクワット
+    duration_sec: 45
+    reps: 8
+    level_min: 2
+    note: 椅子に座る寸前で止める。膝がつま先より前に出ないように。
+    safety_tags: [standing_short, hip_load, no_valsalva]
+
+  - name: シーテッドロウ(バンド)
+    duration_sec: 60
+    reps: 10
+    level_min: 2
+    note: 床に座り、足にバンドをかけて両端を引く。背筋を伸ばす。息を止めない。
+    safety_tags: [seated, no_valsalva]
+
+  - name: カーフレイズ
+    duration_sec: 45
+    reps: 12
+    level_min: 1
+    note: 立位でかかとを上下。バランスが不安なら壁や机に手を添える。
+    safety_tags: [standing_short, no_valsalva]
+
+  - name: ヒップヒンジ(浅角度)
+    duration_sec: 45
+    reps: 8
+    level_min: 3
+    note: お辞儀のように上体を倒すが、角度30度まで。それ以上は曲げない。
+    safety_tags: [standing_short, forward_bend_shallow, no_valsalva]
+
+  - name: バンドプルアパート(座位)
+    duration_sec: 45
+    reps: 10
+    level_min: 2
+    note: 椅子に座り、バンドを胸の前で持って横に引く。肩甲骨を寄せる意識。
+    safety_tags: [seated, no_valsalva]
+
+mobility:
+  - name: 股関節サークル(仰臥位)
+    duration_sec: 60
+    reps: 10
+    level_min: 1
+    note: 仰向けで片膝を立て、ゆっくり外回し・内回し。各方向10回。
+    safety_tags: [supine, requires_post_meal_check]
+
+  - name: 股関節サークル(座位)
+    duration_sec: 60
+    reps: 10
+    level_min: 1
+    note: 椅子に座って片足を持ち上げ、ゆっくり円を描く。両足。仰臥位の代替版。
+    safety_tags: [seated]
+
+  - name: 足首ロール
+    duration_sec: 45
+    reps: 10
+    level_min: 1
+    note: 座位で足首をゆっくり回す。両足、各方向10回。
+    safety_tags: [seated]
+
+  - name: 胸椎回旋(座位)
+    duration_sec: 45
+    reps: 8
+    level_min: 1
+    note: 椅子に座り、胸の前で手を組んで上体を左右にゆっくりひねる。腰ではなく胸を回す意識。
+    safety_tags: [seated, no_valsalva]
+
+  - name: 肩甲帯リリース
+    duration_sec: 45
+    reps: 10
+    level_min: 1
+    note: 肩を後ろに大きく回す。前回し・後ろ回し各10回。
+    safety_tags: [seated]
+
+  - name: ネックロール(半円)
+    duration_sec: 45
+    reps: 6
+    level_min: 1
+    note: 顎を引きながら左→前→右→前と半円を描く。後ろ回しはしない。
+    safety_tags: [seated]
+
+  - name: ハムストリングストレッチ(座位)
+    duration_sec: 60
+    reps: 2
+    level_min: 1
+    note: 椅子に浅く座り、片足を前に伸ばしてかかとを床に。背筋を伸ばしたまま股関節から前に倒す（軽く）。
+    safety_tags: [seated, forward_bend_shallow]

@@ -1,0 +1,12 @@
+# Local paths config
+# Copy this file to paths.yaml and edit for your environment.
+# paths.yaml is gitignored to avoid committing local paths.
+
+# Obsidianのvaultルートへの絶対パス（フォワードスラッシュで記述）
+obsidian_vault: "C:/Users/<USERNAME>/Obsidian"
+
+# Vault配下の運動記録ディレクトリ（vault rootからの相対パス）
+exercise_subdir: "Diary/exercise"
+
+# 月次レポートの下書き出力先（vault rootからの相対パス）
+content_drafts_subdir: "Articles/Note/yuraiki/drafts"

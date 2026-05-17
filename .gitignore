@@ -1,0 +1,23 @@
+# 個人パスを含む設定ファイル
+config/paths.yaml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local state (if any)
+.claude/cache/
